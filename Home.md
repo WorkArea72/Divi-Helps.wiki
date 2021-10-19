@@ -4,4 +4,5 @@ En esta Wiki añadiré las webs más interesantes que encuentre sobre la plantil
 
 * [https://www.elegantthemes.com/](https://www.elegantthemes.com/)
 * [https://divilover.com/divi-tips-tricks/](https://divilover.com/divi-tips-tricks/)
+* [Explicación de Divi Resposive](https://astucesdivi.com/es/responsive-design-divi/)
 
