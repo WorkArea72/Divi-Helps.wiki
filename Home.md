@@ -7,4 +7,4 @@ En esta Wiki añadiré las webs más interesantes que encuentre sobre la plantil
 * [Explicación de Divi Resposive](https://astucesdivi.com/es/responsive-design-divi/)
 * [Explicación imágenes en Divi](https://ayudawp.com/tutorial-divi-todo-lo-que-debes-saber-sobre-los-tamanos-y-uso-de-imagenes/)
 * [Peeayecreative](https://www.peeayecreative.com/)
-
+* [Divi Layouts Cloud](https://layoutscloud.com/)
