@@ -8,3 +8,4 @@ En esta Wiki añadiré las webs más interesantes que encuentre sobre la plantil
 * [Explicación imágenes en Divi](https://ayudawp.com/tutorial-divi-todo-lo-que-debes-saber-sobre-los-tamanos-y-uso-de-imagenes/)
 * [Peeayecreative](https://www.peeayecreative.com/)
 * [Divi Layouts Cloud](https://layoutscloud.com/)
+* [Módulos DIVIGEAR](https://www.divigear.com/product/advanced-divi-heading-modules/)
