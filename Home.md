@@ -10,3 +10,4 @@ En esta Wiki añadiré las webs más interesantes que encuentre sobre la plantil
 * [Divi Layouts Cloud](https://layoutscloud.com/)
 * [Módulos DIVIGEAR](https://www.divigear.com/product/advanced-divi-heading-modules/)
 * [Divi Express](https://divi.express/)
+* [Divi Next](https://www.divinext.com/)
