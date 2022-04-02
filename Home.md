@@ -11,3 +11,4 @@ En esta Wiki añadiré las webs más interesantes que encuentre sobre la plantil
 * [Módulos DIVIGEAR](https://www.divigear.com/product/advanced-divi-heading-modules/)
 * [Divi Express](https://divi.express/)
 * [Divi Next](https://www.divinext.com/)
+* [Botón leer más muestra Sección](https://divilover.com/divi-read-more-button-with-jquery/?utm_medium=email&utm_source=getresponse&utm_content=%5BDivi%20tutorial%5D%20Divi%20Read%20More%20Button%20with%20jQuery%20&utm_campaign=Divi%20Lovers)
